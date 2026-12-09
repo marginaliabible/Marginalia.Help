@@ -49,6 +49,24 @@
       "title": "Resources panel",
       "section": "Panels",
       "path": "articles/resources.md"
+    },
+    {
+      "id": "terms-of-use",
+      "title": "Terms of Use",
+      "section": "Legal",
+      "path": "articles/terms-of-use.md"
+    },
+    {
+      "id": "privacy-policy",
+      "title": "Privacy Policy",
+      "section": "Legal",
+      "path": "articles/privacy-policy.md"
+    },
+    {
+      "id": "copyright-notices",
+      "title": "Copyright & Notices",
+      "section": "Legal",
+      "path": "articles/copyright-notices.md"
     }
   ],
   "tours": [

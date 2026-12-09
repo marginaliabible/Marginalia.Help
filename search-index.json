@@ -130,6 +130,110 @@
         "resource-cards"
       ],
       "body": "Resources Panel Marginalia indexes all of your resources by scripture reference then makes them available for each verse. Resources can include your own notes synced from your cloud provider and resources from your ministry, all of which are configured via Account Sync. You can then access those resources via the Resources side panel. Show me how The colorful circles around the verse numbers in your Bible indicate that resources are available for that verse. Multiple colors indicate there are different tagged resources available. Up to five colors will be displayed for a verse. If more than five different tags apply, a + symbol is also displayed. Clicking a verse number opens the Resources side panel for that verse. The top of the panel displays the currently selected verse or verses. Clicking the verse reference jumps to the first selected verse in your Bible. If multiple verses are selected, an ALL | ANY toggle lets filter to resources containing all the selected verses or any of them. Resource Tags When selecting resources from the Account Sync panel, you can tag resources, each tag being assigned a unique color. The tags for the currently selected verse or verses are displayed at the top of the Resources panel. Clicking a tag toggles the display of resources with that tag. Toggling persists for your current session, and is reflected in the colors of the circles around the verse numbers in your Bible. This allows you to browse only the resources you're interested in for your current study session. Below the tags are the resources for the currently selected verse(s)/tags. Each verse has a swatch with the color for each tag for that resource. You can view the resource name by hovering over the swatch (desktop) or long-pressing it (mobile). Resource Cards Each resource is displayed as a card with the resource's name, a swatch for each tag, the page number(s) the selected verse(s) appear on in that resource. Clicking a page number opens the resource to that page in the document viewer, highlighting the verse in the document."
+    },
+    {
+      "id": "terms-of-use",
+      "title": "Terms of Use",
+      "section": "Legal",
+      "headings": [
+        "The Service",
+        "Open-source software vs. the hosted Service",
+        "Documents and third-party content",
+        "Ownership",
+        "Your materials",
+        "Subscriptions",
+        "Scripture and other licensed texts",
+        "Reproduction accuracy",
+        "Acceptable use",
+        "Accounts and File Sync",
+        "Disclaimers",
+        "Limitation of liability",
+        "Termination",
+        "Changes",
+        "Governing law",
+        "Contact"
+      ],
+      "headingSlugs": [
+        "the-service",
+        "open-source-software-vs-the-hosted-service",
+        "documents-and-third-party-content",
+        "ownership",
+        "your-materials",
+        "subscriptions",
+        "scripture-and-other-licensed-texts",
+        "reproduction-accuracy",
+        "acceptable-use",
+        "accounts-and-file-sync",
+        "disclaimers",
+        "limitation-of-liability",
+        "termination",
+        "changes",
+        "governing-law",
+        "contact"
+      ],
+      "body": "Terms of Use Last updated: December 8, 2026 These Terms of Use (“Terms”) govern your access to and use of Marginalia (the website, apps, and related services at marginaliabible.com and related domains, together the “Service”), operated by Denny Caldwell (“we,” “us,” or “our”). Rights under these Terms may be assigned to Technically Publishing, LLC (or its successor) without changing your obligations. By accessing or using the Service, you agree to these Terms and to our Privacy Policy. If you do not agree, do not use the Service. The Service Marginalia is a Scripture browser and related tools. Depending on what is available in your deployment, the Service may include: Reading and searching Bible translations Optional Subscriptions to third-party libraries and catalogs Optional accounts and File Sync (including settings backup and syncing documents from cloud storage or Local Folders via Watchman) Document viewing, conversion, indexing, and optional OCR Some features require signing in with a third-party account (such as Google or Microsoft). Provider terms also apply to those connections. Open-source software vs. the hosted Service Parts of Marginalia’s client software, research tooling, and help content may be released under the MIT License (or other open-source licenses). Using the hosted Service does not relicense proprietary hosted features such as File Sync, document processing and storage, Watchman-related cloud services, or operator tools. Open-source licenses and these Terms both apply where relevant; the Service remains subject to these Terms. Documents and third-party content Content you see in Marginalia may come from, but is not limited to: Your materials — files you sync, upload, or open (including via File Sync, Local Folders / Watchman, or cloud storage) Subscriptions — libraries and documents loaded from third-party hosts you connect Packaged texts — Bible translations and similar materials from their respective publishers or licensors Ownership Title and copyright in content remain with the applicable rights holder. Displaying or processing content in Marginalia does not transfer ownership to us or to you (except rights you already have in your own materials). Your materials You retain rights to your materials. By enabling File Sync or otherwise providing content to the Service, you grant us a limited license to process, store, convert, index, and display that content solely to provide the features you enable. You represent that you have the rights or permission needed to sync or upload that content. If you sync or upload material you are not licensed to use, that is your responsibility. You agree to indemnify and hold us harmless from claims arising from content you provide or sync without adequate rights. Subscriptions Third-party catalogs and documents remain under their publishers’ licenses and policies. Connecting a subscription does not transfer those rights to you or to us. We do not control third-party hosts’ availability, legality, or privacy practices. Ordinary network requests to those hosts may expose information such as your IP address to them. Scripture and other licensed texts Bible translations and similar texts remain under their respective licenses. Attribution appears in the app where available. Redistribution of downloaded copies may be further limited by those licenses. See Copyright & Notices. Reproduction accuracy We use commercially reasonable efforts to display and convert documents faithfully (including OCR and markup conversion where used). We do not warrant that any reproduction, OCR output, extracted text, Scripture reference index, or formatting is complete, accurate, or error-free. When accuracy matters, verify against authoritative sources. Acceptable use By accessing or using the Service, you agree not to: Abuse, disrupt, or overload the Service Scrape or automate access in ways that may harm the Service or other users Sync or upload unlawful or infringing content Attempt to access another user’s libraries or accounts without authorization Circumvent security or access controls Accounts and File Sync When you connect an account: You authorize us to receive limited profile information and tokens needed to provide the features you enable File Sync may store a settings backup in your cloud provider’s app folder and may download, convert, index, and store documents you select Send document contents to a third-party processor for OCR or other processing Cloud provider permissions may be broader than the files you select; use caution, or prefer Local Folders / Watchman where available Disconnecting an account does not delete all related processing data immediately. See the Privacy Policy for retention details. Disclaimers THE SERVICE IS PROVIDED “AS IS” AND “AS AVAILABLE,” WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. We do not warrant uninterrupted or error-free operation. The Service is not legal, pastoral, medical, or academic advice. Scripture text and document reproductions are not guaranteed accurate. Limitation of liability TO THE MAXIMUM EXTENT PERMITTED BY LAW, WE ARE NOT LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR FOR LOST PROFITS, DATA, OR GOODWILL, ARISING FROM YOUR USE OF THE SERVICE. OUR TOTAL LIABILITY FOR CLAIMS RELATING TO THE SERVICE WILL NOT EXCEED THE LESSER OF (A) AMOUNTS YOU PAID US FOR THE SERVICE IN THE TWELVE MONTHS BEFORE THE CLAIM OR (B) ONE HUNDRED U.S. DOLLARS (US $100). Termination We may suspend or terminate access to the Service if you violate these Terms or if we discontinue the Service. Provisions that by their nature should survive (including ownership, indemnity, disclaimers, and limitation of liability) will survive. Changes We may update these Terms from time to time. The “Last updated” date will change when we do. Continued use after updates constitutes acceptance of the revised Terms. Governing law These Terms are governed by the laws of the State of North Carolina and applicable United States federal law, without regard to conflict-of-law rules. Contact Questions about these Terms: privacy@marginaliabible.com."
+    },
+    {
+      "id": "privacy-policy",
+      "title": "Privacy Policy",
+      "section": "Legal",
+      "headings": [
+        "Summary",
+        "Information we handle",
+        "On your device (no account required)",
+        "Network requests without an account",
+        "When you connect an account / File Sync",
+        "Operational logs",
+        "Analytics",
+        "How we use information",
+        "Sharing",
+        "Retention",
+        "Your choices",
+        "Children",
+        "International users",
+        "Changes",
+        "Contact"
+      ],
+      "headingSlugs": [
+        "summary",
+        "information-we-handle",
+        "on-your-device-no-account-required",
+        "network-requests-without-an-account",
+        "when-you-connect-an-account-file-sync",
+        "operational-logs",
+        "analytics",
+        "how-we-use-information",
+        "sharing",
+        "retention",
+        "your-choices",
+        "children",
+        "international-users",
+        "changes",
+        "contact"
+      ],
+      "body": "Privacy Policy Last updated: December 8, 2026 This Privacy Policy describes how Denny Caldwell (“we,” “us,” or “our”) handles information in connection with Marginalia (the “Service”). Rights under this Policy may be assigned to Technically Publishing, LLC (or its successor) without changing your rights under this Policy except as required by law. Contact: privacy@marginaliabible.com. Related: Terms of Use and Copyright & Notices. Summary Much of Marginalia works in your browser without an account. Preferences and downloaded translations are stored locally on your device. Optional accounts and File Sync process additional information on our servers (and with cloud providers you connect). We use Cloudflare Web Analytics today and may add product analytics later. We do not sell your personal information for advertising. We do not name internal system codenames in this Policy; we describe product features such as File Sync, Local Folders, and Watchman. Information we handle On your device (no account required) Depending on how you use the Service, your browser may store: Preferences (theme, starred translations, language filters, last book/chapter, and similar settings) Subscription URLs you connect Search and jump history Downloaded Bible translation text and resource indexes (for offline reuse) Temporary authentication state for optional private library access This data generally stays in your browser storage (such as localStorage, sessionStorage, and IndexedDB) unless you enable sync features that copy settings or files elsewhere. Network requests without an account When you load translations, help content, or Subscription libraries, your browser contacts our hosts and/or third-party hosts (including CDNs and publisher URLs you paste). Those operators may receive ordinary request metadata such as IP address, user agent, and requested URL. When you connect an account / File Sync If you sign in (for example with Google or Microsoft) and use File Sync: Profile data from the provider (such as account id, display name, email, and avatar), as needed to identify your session Session cookies to keep you signed in and to authorize access to synced libraries Settings backup stored in your Drive or OneDrive app folder when that File Sync option is enabled Selected documents you choose to sync: file contents, names, paths or item ids, tags, and processing status; we may convert, index (including Scripture references), and store rendered pages and related metadata on our storage Optional cloud OCR when used: document contents may be sent to a recognition provider (such as Microsoft Azure Document Intelligence) to extract text Watchman / Local Folders: machine identifiers, host information, selected folder paths, file sizes, hashes, and file bytes for folders you choose to sync Provider permissions (especially for cloud File Sync) may allow broader listing or read access than the files you select. We intend to access only what you select for Marginalia; still, use caution or prefer Local Folders / Watchman where available. Operational logs We keep operational logs to run and secure the Service (for example user or document identifiers, processing state, and errors). These are distinct from product analytics but may include similar identifiers. Analytics We use analytics to understand how the Service is used and to improve it. Today: Cloudflare Web Analytics on our hosting (privacy-oriented site metrics such as page views and performance-related measurements as provided by Cloudflare). Later: We may add product analytics tools (for example PostHog or similar) to measure feature usage and diagnose issues. We may collect usage and diagnostic data ourselves or through processors. This Policy does not promise that we never use analytics. We do not sell personal information for advertising. If our practices change materially, we will update this Policy and the “Last updated” date. How we use information We use information to: Provide, maintain, and improve the Service Authenticate you and operate File Sync, Local Folders / Watchman, and related features Process and display documents and Scripture Secure the Service, prevent abuse, and debug problems Communicate about the Service when you contact us Comply with law Sharing We share information with: Service providers / processors that help us host, store, convert, authenticate, OCR, or analyze the Service (for example cloud infrastructure and Cloudflare) Cloud providers you connect (Google, Microsoft, and others), under their terms, when you authorize access Third-party Subscription hosts you choose to load, via ordinary browser requests Authorities when required by law or to protect rights and safety We do not sell your personal information for advertising. Retention Browser-local data remains until you clear it or uninstall storage for the site Session and related cookies last according to their configured lifetimes Cloud provider refresh credentials are subject to idle and maximum lifetime rules (on the order of days to about a month of inactivity, depending on configuration) Disconnecting a provider does not always delete all sync-related metadata immediately; document packages that are no longer shared may become eligible for purge after a waiting period (on the order of about ten days). Some manifests or operational records may remain longer as needed to operate the Service securely Exact periods may change as we operate the Service; we will not overclaim instant deletion. Your choices Use the Service without connecting an account for core Scripture browsing Disconnect cloud accounts and stop Watchman syncing Clear browser storage for the site Contact us at privacy@marginaliabible.com to ask questions or request assistance with account-related data where applicable Children The Service is not directed to children under 13, and we do not knowingly collect personal information from children under 13. International users The Service may be hosted in the United States. If you access it from elsewhere, you understand information may be processed in the U.S. and other locations where we or our processors operate. Changes We may update this Privacy Policy from time to time. Continued use after an update means you acknowledge the revised Policy. Check the “Last updated” date above. Contact privacy@marginaliabible.com"
+    },
+    {
+      "id": "copyright-notices",
+      "title": "Copyright & Notices",
+      "section": "Legal",
+      "headings": [
+        "Marginalia service",
+        "Open-source Marginalia components",
+        "Content belonging to others",
+        "Bible translations",
+        "Third-party software",
+        "Related"
+      ],
+      "headingSlugs": [
+        "marginalia-service",
+        "open-source-marginalia-components",
+        "content-belonging-to-others",
+        "bible-translations",
+        "third-party-software",
+        "related"
+      ],
+      "body": "Copyright & Notices Last updated: December 8, 2026 Marginalia service © 2026 Denny Caldwell. All rights reserved for the Marginalia service, branding, and proprietary hosted features (including File Sync, document conversion and storage, the Watchman agent, and related operator tools). Rights may be assigned to Technically Publishing, LLC (or its successor). Contact: privacy@marginaliabible.com. Open-source Marginalia components Certain Marginalia components are available under the MIT License, including the browser application, research tooling, and help content where so designated in their public repositories. The MIT License text is included with those projects. Using the hosted Service does not relicense proprietary features; see the Terms of Use. Content belonging to others User-synced documents, Subscription libraries, and Bible translations are owned by their respective rights holders under their respective licenses. Marginalia’s display or processing does not change ownership. If you sync or upload content, you are responsible for having the rights to do so. We do not warrant that document reproductions, OCR, or indexes are complete or accurate. See the Terms of Use. Bible translations Each translation retains the license defined by its source. Where known, a short license line appears in the app under starred translations (Bible pane) and for translations listed in the Translations panel. When license details are unknown, the app may show that details are unavailable rather than inventing a grant. Do not assume that a translation’s presence in Marginalia grants you rights to redistribute the text outside the Service beyond what that translation’s license allows. Third-party software Marginalia uses open-source libraries, including: | Component | License | |-----------|---------| | PDF.js | Apache License 2.0 | | Bootstrap | MIT | | Bootstrap Icons | MIT | | Font Awesome Free | SIL OFL 1.1 (fonts), MIT (code), CC BY 4.0 (icons) | | React / React DOM | MIT | | Redux Toolkit / React Redux | MIT | | idb | ISC | | MiniSearch | MIT | | stemmer | MIT | | react-select | MIT | | react-markdown | MIT | | remark-gfm | MIT | | rehype-raw | MIT | | react-joyride | MIT | Related Terms of Use Privacy Policy"
     }
   ]
 }
