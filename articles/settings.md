@@ -1,6 +1,6 @@
 # Settings
 
-Settings control theme, preferred Bible languages, and where to manage library sources.
+Settings control theme, preferred Bible languages, clipboard copy options, and where to manage library sources.
 
 ## Walk through Settings
 
@@ -14,6 +14,7 @@ You can also open Settings with the gear in the header, then click the help icon
 - **Translator italics** — italicize words supplied by the translator*
 - **Paragraph marks** — show paragraph markers*
 - **Languages** — which languages appear when browsing translations
+- **Clipboard** — how verse references look when you copy them
 - **Sources** — libraries and subscriptions live under File Sync → Subscriptions
 
 Close the dialog when you are done; your choices are remembered for the next visit.

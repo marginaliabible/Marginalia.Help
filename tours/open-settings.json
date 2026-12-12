@@ -27,6 +27,12 @@
       "placement": "top"
     },
     {
+      "target": "settings-clipboard",
+      "title": "Clipboard",
+      "content": "Customize how verses appear when you copy them to your clipboard.",
+      "placement": "top"
+    },
+    {
       "target": "settings-sources",
       "title": "Sources",
       "content": "Libraries and subscriptions are managed in File Sync → Subscriptions, not here in Settings.",
